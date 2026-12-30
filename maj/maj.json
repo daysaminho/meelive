@@ -1,0 +1,10 @@
+{
+ "version": "1.0.0",
+ "socle": "1.0.0",
+ "fichier": "meelive-1.0.0.gz",
+ "taille": 433366,
+ "sha256": "6c9297bc2f0dd1dbc1ad03bb11c326c76843b694211569314e24f485549f227b",
+ "nouveautes": [
+  "La première version de MeeLive"
+ ]
+}

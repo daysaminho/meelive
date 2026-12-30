@@ -1,0 +1,7 @@
+MeeLive utilise ces travaux libres :
+
+FFmpeg : voir LICENSE-ffmpeg.txt et LISEZ-MOI-ffmpeg.txt.
+Electron et Chromium : voir LICENSE.electron.txt et LICENSES.chromium.html dans le dossier du logiciel.
+Polices Sora et Unbounded : licence SIL Open Font License, dans le code du logiciel (app/fonts).
+
+MeeLive n'est pas lié à Twitch ni à YouTube.
