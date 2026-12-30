@@ -1,10 +1,14 @@
 {
- "version": "1.0.0",
+ "type": "maj",
+ "app": "meelive",
+ "plateforme": "windows",
+ "version": "1.1.0",
  "socle": "1.0.0",
- "fichier": "meelive-1.0.0.gz",
- "taille": 433366,
- "sha256": "6c9297bc2f0dd1dbc1ad03bb11c326c76843b694211569314e24f485549f227b",
+ "fichier": "meelive-1.1.0.gz",
+ "taille": 435236,
+ "sha256": "0c56e8be3d47b420823faeb43a9c41f054c3d7ee07c416e73575332d596b9aea",
  "nouveautes": [
-  "La première version de MeeLive"
- ]
+  "Mises à jour protégées : tout ce qui n'est pas signé par Mee est refusé"
+ ],
+ "signature": "J1VUjLggWbNMLoWZD0IpAdKU49b2/d49hbAsHTIrZeMQ4FzIdqRFeV9hD6M+udWeuXhE60G2r4unRSQDRH9uCA=="
 }
